@@ -35,4 +35,4 @@ int main(){
  
  
 
-// perf: small loop optimization
+// note: verified compatibility check
