@@ -35,4 +35,4 @@ int main(){
  
  
 
-// note: verified compatibility check
+// sync: update state checkpoint
