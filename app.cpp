@@ -37,4 +37,4 @@ int main(){
  
  
  
-// note: verified compatibility check
+// debug: validation checkpoint
